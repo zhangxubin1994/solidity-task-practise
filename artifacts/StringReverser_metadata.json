@@ -1,0 +1,75 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "input",
+						"type": "string"
+					}
+				],
+				"name": "reverseString",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"reverseString(string)": {
+					"details": "反转字符串",
+					"params": {
+						"input": "输入的字符串"
+					},
+					"returns": {
+						"_0": "反转后的字符串"
+					}
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"task-practise/2_StringReverser.sol": "StringReverser"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"task-practise/2_StringReverser.sol": {
+			"keccak256": "0x545e273f2a992ad123f4b22cdc92781d8f79334b06fdd3cc544852dbf9385ea0",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://fb3ce5d19d95b6c03c961041cde383baeea311b99f07f26cb47369a3977b76fb",
+				"dweb:/ipfs/QmaXEtEFKK3DNjEguedwjihWWFm9kFiQp3AWmx64Qj3BMY"
+			]
+		}
+	},
+	"version": 1
+}

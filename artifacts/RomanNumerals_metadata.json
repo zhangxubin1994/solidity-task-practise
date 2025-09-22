@@ -1,0 +1,174 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint16[]",
+						"name": "nums",
+						"type": "uint16[]"
+					}
+				],
+				"name": "batchToRoman",
+				"outputs": [
+					{
+						"internalType": "string[]",
+						"name": "",
+						"type": "string[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getSupportedRange",
+				"outputs": [
+					{
+						"internalType": "uint16",
+						"name": "min",
+						"type": "uint16"
+					},
+					{
+						"internalType": "uint16",
+						"name": "max",
+						"type": "uint16"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint16",
+						"name": "num",
+						"type": "uint16"
+					}
+				],
+				"name": "toRoman",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint16",
+						"name": "num",
+						"type": "uint16"
+					}
+				],
+				"name": "toRomanOptimized",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint16",
+						"name": "num",
+						"type": "uint16"
+					}
+				],
+				"name": "toRomanSimple",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"batchToRoman(uint16[])": {
+					"details": "批量转换多个数字",
+					"params": {
+						"nums": "要转换的数字数组"
+					},
+					"returns": {
+						"_0": "罗马数字字符串数组"
+					}
+				},
+				"getSupportedRange()": {
+					"details": "获取支持的数值范围"
+				},
+				"toRoman(uint16)": {
+					"details": "将整数转换为罗马数字",
+					"params": {
+						"num": "要转换的整数（1-3999）"
+					},
+					"returns": {
+						"_0": "罗马数字字符串"
+					}
+				},
+				"toRomanOptimized(uint16)": {
+					"details": "优化的版本，使用固定大小的预分配数组",
+					"params": {
+						"num": "要转换的整数（1-3999）"
+					},
+					"returns": {
+						"_0": "罗马数字字符串"
+					}
+				},
+				"toRomanSimple(uint16)": {
+					"details": "使用字符串拼接的简化版本（Solidity 0.8.12+）"
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"task-practise/3_StringReverser.sol": "RomanNumerals"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"task-practise/3_StringReverser.sol": {
+			"keccak256": "0x856601a048cc5936afa8c20c05a77fa3e61dcb8a66d4b25e69b5e57338ea4565",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://dad4cd5dad9162a0554179c83029b79e87c5a53018fd18b1aac65f6e03d0ee98",
+				"dweb:/ipfs/QmdSyfkKTohtKi8NBCXxQ2dbGhweHJdcMoXpXrJMC1pNNc"
+			]
+		}
+	},
+	"version": 1
+}

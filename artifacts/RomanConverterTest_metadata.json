@@ -1,0 +1,81 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "converter",
+				"outputs": [
+					{
+						"internalType": "contract RomanNumeralsConverter",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "runTests",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"runTests()": {
+					"details": "运行测试用例"
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"task-practise/4_RomanNumeralsConverter.sol": "RomanConverterTest"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"task-practise/4_RomanNumeralsConverter.sol": {
+			"keccak256": "0xb0909afe71fd0792c957496361d8ed9938819ad1ba6595dd59e35b23663a22f0",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8643e8d82e1c070453bffbf27eff36689b48fbdd62f73627d74ba1bf317dd309",
+				"dweb:/ipfs/QmVezCVFJYwLfKp9HpKLovFPKoWWKR3cVhB1sKVUECVwDE"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,164 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string[]",
+						"name": "romans",
+						"type": "string[]"
+					}
+				],
+				"name": "batchConvert",
+				"outputs": [
+					{
+						"internalType": "uint256[]",
+						"name": "",
+						"type": "uint256[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "bytes1",
+						"name": "romanChar",
+						"type": "bytes1"
+					}
+				],
+				"name": "getRomanValue",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "roman",
+						"type": "string"
+					}
+				],
+				"name": "isValidRoman",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "roman",
+						"type": "string"
+					}
+				],
+				"name": "romanToInt",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"batchConvert(string[])": {
+					"details": "批量转换多个罗马数字",
+					"params": {
+						"romans": "罗马数字字符串数组"
+					},
+					"returns": {
+						"_0": "转换后的整数数组"
+					}
+				},
+				"getRomanValue(bytes1)": {
+					"details": "获取单个罗马数字字符的值",
+					"params": {
+						"romanChar": "罗马数字字符"
+					},
+					"returns": {
+						"_0": "对应的数值"
+					}
+				},
+				"isValidRoman(string)": {
+					"details": "验证罗马数字字符串是否有效",
+					"params": {
+						"roman": "罗马数字字符串"
+					},
+					"returns": {
+						"_0": "是否有效"
+					}
+				},
+				"romanToInt(string)": {
+					"details": "将罗马数字转换为整数",
+					"params": {
+						"roman": "罗马数字字符串（只支持大写字母）"
+					},
+					"returns": {
+						"_0": "转换后的整数值"
+					}
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"task-practise/4_RomanNumeralsConverter.sol": "RomanNumeralsConverter"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"task-practise/4_RomanNumeralsConverter.sol": {
+			"keccak256": "0xb0909afe71fd0792c957496361d8ed9938819ad1ba6595dd59e35b23663a22f0",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8643e8d82e1c070453bffbf27eff36689b48fbdd62f73627d74ba1bf317dd309",
+				"dweb:/ipfs/QmVezCVFJYwLfKp9HpKLovFPKoWWKR3cVhB1sKVUECVwDE"
+			]
+		}
+	},
+	"version": 1
+}

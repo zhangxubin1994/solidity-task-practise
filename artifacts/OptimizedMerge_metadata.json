@@ -1,0 +1,74 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256[]",
+						"name": "arr1",
+						"type": "uint256[]"
+					},
+					{
+						"internalType": "uint256[]",
+						"name": "arr2",
+						"type": "uint256[]"
+					}
+				],
+				"name": "mergeOptimized",
+				"outputs": [
+					{
+						"internalType": "uint256[]",
+						"name": "",
+						"type": "uint256[]"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"mergeOptimized(uint256[],uint256[])": {
+					"details": "Gas优化的合并函数（避免多次条件判断）"
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"task-practise/5_OptimizedMerge.sol": "OptimizedMerge"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"task-practise/5_OptimizedMerge.sol": {
+			"keccak256": "0x93bcba683ee1ff44b3f808ca3b5bbbdfe991c955c33afb876d14d7c48555a89c",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1c505d46d07be1a1808cb879f2b87bfc4f15ed7b53a07f8756310dd9ae2485ea",
+				"dweb:/ipfs/QmZQe89EZPJEmP3hzWqehihPsESQs6xDRqGEDcDCWB8Z1L"
+			]
+		}
+	},
+	"version": 1
+}

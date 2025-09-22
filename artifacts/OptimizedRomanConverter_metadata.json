@@ -1,0 +1,91 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getSupportedCharacters",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "roman",
+						"type": "string"
+					}
+				],
+				"name": "romanToInt",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"getSupportedCharacters()": {
+					"details": "获取支持的罗马数字字符列表"
+				},
+				"romanToInt(string)": {
+					"details": "优化的罗马数字转换函数",
+					"params": {
+						"roman": "罗马数字字符串"
+					},
+					"returns": {
+						"_0": "转换后的整数值"
+					}
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"task-practise/4_RomanNumeralsConverter.sol": "OptimizedRomanConverter"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"task-practise/4_RomanNumeralsConverter.sol": {
+			"keccak256": "0xb0909afe71fd0792c957496361d8ed9938819ad1ba6595dd59e35b23663a22f0",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8643e8d82e1c070453bffbf27eff36689b48fbdd62f73627d74ba1bf317dd309",
+				"dweb:/ipfs/QmVezCVFJYwLfKp9HpKLovFPKoWWKR3cVhB1sKVUECVwDE"
+			]
+		}
+	},
+	"version": 1
+}
